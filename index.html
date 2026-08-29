@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mohammad Ramezani | کارت ویزیت دیجیتال</title>
+    
+    <!-- فونت وزیرمتن و فونت آیکون FontAwesome -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Vazirmatn:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        :root {
+            --bg-color: #646363;
+            --card-bg: rgba(35, 36, 38, 0.85);
+            --button-bg: rgba(45, 47, 50, 0.9);
+            --button-hover: rgba(60, 63, 68, 1);
+            --silver-primary: #e0e0e0;
+            --silver-gradient: linear-gradient(135deg, #ffffff 0%, #c0c0c0 50%, #8a8d91 100%);
+            --silver-border: rgba(220, 220, 225, 0.4);
+            --text-main: #f5f5f7;
+            --text-sub: #b0b3b8;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Vazirmatn', sans-serif;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            background-image: radial-gradient(circle at 50% 20%, rgba(255, 255, 255, 0.08) 0%, transparent 60%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        /* کارت اصلی */
+        .business-card {
+            width: 100%;
+            max-width: 420px;
+            background: var(--card-bg);
+            border-radius: 28px;
+            position: relative;
+            padding: 40px 24px;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5), inset 0 0 0 1px rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(16px);
+            overflow: hidden;
+        }
+
+        /* حاشیه و گوشه‌های نقره‌ای کلاسیک لوکس */
+        .silver-frame {
+            position: absolute;
+            top: 12px;
+            left: 12px;
+            right: 12px;
+            bottom: 12px;
+            border: 1px solid var(--silver-border);
+            border-radius: 20px;
+            pointer-events: none;
+        }
+
+        .corner-ornament {
+            position: absolute;
+            width: 32px;
+            height: 32px;
+            stroke: #d1d5db;
+            fill: none;
+            stroke-width: 1.5;
+        }
+        .corner-tl { top: 6px; left: 6px; transform: scaleX(-1); }
+        .corner-tr { top: 6px; right: 6px; }
+        .corner-bl { bottom: 6px; left: 6px; transform: scale(-1, -1); }
+        .corner-br { bottom: 6px; right: 6px; transform: scaleY(-1); }
+
+        /* هدر و لوگو */
+        .header {
+            text-align: center;
+            position: relative;
+            z-index: 2;
+            margin-bottom: 28px;
+        }
+
+        .logo-container {
+            width: 95px;
+            height: 95px;
+            margin: 0 auto 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            filter: drop-shadow(0 4px 10px rgba(0,0,0,0.3));
+        }
+
+        .logo-container img {
+            max-width: 100%;
+            max-height: 100%;
+            object-fit: contain;
+        }
+
+        .name-title {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.6rem;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            background: var(--silver-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 6px;
+            direction: ltr;
+        }
+
+        .subtitle {
+            font-size: 0.9rem;
+            color: var(--text-sub);
+            font-weight: 400;
+        }
+
+        /* لیست دکمه‌ها */
+        .links-list {
+            display: flex;
+            flex-direction: column;
+            gap: 13px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .action-btn {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background: var(--button-bg);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            padding: 13px 18px;
+            border-radius: 16px;
+            text-decoration: none;
+            color: var(--text-main);
+            transition: all 0.25s ease;
+            cursor: pointer;
+            width: 100%;
+        }
+
+        .action-btn:hover, .action-btn:active {
+            background: var(--button-hover);
+            border-color: rgba(220, 220, 225, 0.4);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 15px rgba(0,0,0,0.25);
+        }
+
+        .btn-content {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .icon-box {
+            width: 40px;
+            height: 40px;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid var(--silver-border);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.15rem;
+            color: #f1f5f9;
+        }
+
+        .btn-text {
+            text-align: right;
+        }
+
+        .btn-title {
+            font-size: 0.95rem;
+            font-weight: 700;
+            display: block;
+        }
+
+        .btn-subtitle {
+            font-size: 0.78rem;
+            color: var(--text-sub);
+            direction: ltr;
+            text-align: right;
+            display: block;
+            margin-top: 1px;
+        }
+
+        .arrow-icon {
+            color: var(--silver-primary);
+            font-size: 0.85rem;
+            opacity: 0.6;
+        }
+
+        /* استایل اختصاصی مودال پاپ‌آپ پیام‌رسان‌ها */
+        .modal-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.75);
+            backdrop-filter: blur(8px);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            z-index: 100;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s ease;
+        }
+
+        .modal-overlay.active {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .modal-content {
+            background: #25272a;
+            border: 1px solid var(--silver-border);
+            width: 100%;
+            max-width: 360px;
+            border-radius: 22px;
+            padding: 24px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+            transform: scale(0.9);
+            transition: transform 0.3s ease;
+        }
+
+        .modal-overlay.active .modal-content {
+            transform: scale(1);
+        }
+
+        .modal-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            padding-bottom: 12px;
+        }
+
+        .modal-title {
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: #fff;
+        }
+
+        .modal-close {
+            background: none;
+            border: none;
+            color: var(--text-sub);
+            font-size: 1.2rem;
+            cursor: pointer;
+        }
+
+        .messengers-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .messenger-item {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 12px 14px;
+            border-radius: 12px;
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            text-decoration: none;
+            color: #fff;
+            transition: 0.2s ease;
+        }
+
+        .messenger-item:hover {
+            background: rgba(255, 255, 255, 0.1);
+            border-color: var(--silver-primary);
+        }
+
+        .messenger-info {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 0.95rem;
+        }
+
+        .custom-icon {
+            width: 22px;
+            height: 22px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="business-card">
+        <!-- حاشیه و نگاره‌های متالیک نقره‌ای -->
+        <div class="silver-frame"></div>
+        
+        <!-- گوشه‌های تزئینی SVG -->
+        <svg class="corner-ornament corner-tr" viewBox="0 0 36 36"><path d="M2,2 L26,2 C30,2 34,6 34,10 L34,34 M8,8 L26,8 M8,8 L8,26"/></svg>
+        <svg class="corner-ornament corner-tl" viewBox="0 0 36 36"><path d="M2,2 L26,2 C30,2 34,6 34,10 L34,34 M8,8 L26,8 M8,8 L8,26"/></svg>
+        <svg class="corner-ornament corner-br" viewBox="0 0 36 36"><path d="M2,2 L26,2 C30,2 34,6 34,10 L34,34 M8,8 L26,8 M8,8 L8,26"/></svg>
+        <svg class="corner-ornament corner-bl" viewBox="0 0 36 36"><path d="M2,2 L26,2 C30,2 34,6 34,10 L34,34 M8,8 L26,8 M8,8 L8,26"/></svg>
+
+        <!-- بخش بالای کارت: لوگو و نام -->
+        <div class="header">
+            <div class="logo-container">
+                <!-- آدرس تصویر لوگوی PNG شفاف خود را اینجا بگذارید -->
+                <img src="logo.png" alt="Logo" onerror="this.src='https://via.placeholder.com/100x100/3a3a3a/ffffff?text=LOGO'">
+            </div>
+            <h1 class="name-title">Mohammad Ramezani</h1>
+            <!-- عنوان شغلی یا توضیحات کوتاه اختیاری -->
+            <p class="subtitle">محمد رمضانی</p>
+        </div>
+
+        <!-- دکمه‌های عملکرد اصلی -->
+        <div class="links-list">
+
+            <!-- ۱. تماس مستقیم تلفنی -->
+            <!-- در قسمت href شماره خود را با کد کشور وارد کنید: مثلاً tel:+989117892966 -->
+            <a href="tel:+989117892966" class="action-btn">
+                <div class="btn-content">
+                    <div class="icon-box"><i class="fa-solid fa-phone"></i></div>
+                    <div class="btn-text">
+                        <span class="btn-title">تماس مستقیم</span>
+                        <!-- شماره قابل نمایش -->
+                        <span class="btn-subtitle">+989117892966</span>
+                    </div>
+                </div>
+                <i class="fa-solid fa-arrow-left arrow-icon"></i>
+            </a>
+
+            <!-- ۲. ارسال پیام سریع (باز کردن مودال پیام‌رسان‌ها) -->
+            <div class="action-btn" onclick="openMessengerModal()">
+                <div class="btn-content">
+                    <div class="icon-box"><i class="fa-solid fa-comments"></i></div>
+                    <div class="btn-text">
+                        <span class="btn-title">ارسال پیام سریع</span>
+                        <span class="btn-subtitle" style="direction: rtl;">واتساپ، تلگرام، ایتا، بله، روبیکا</span>
+                    </div>
+                </div>
+                <i class="fa-solid fa-chevron-left arrow-icon"></i>
+            </div>
+
+            <!-- ۳. اینستاگرام -->
+            <!-- در قسمت href آدرس پیج خود را قرار دهید -->
+            <a href="https://instagram.com/your_username" target="_blank" class="action-btn">
+                <div class="btn-content">
+                    <div class="icon-box"><i class="fa-brands fa-instagram"></i></div>
+                    <div class="btn-text">
+                        <span class="btn-title">صفحه اینستاگرام</span>
+                        <!-- آیدی اینستاگرام -->
+                        <span class="btn-subtitle">@mamadramzani011</span>
+                    </div>
+                </div>
+                <i class="fa-solid fa-arrow-left arrow-icon"></i>
+            </a>
+
+            <!-- ۴. ذخیره در مخاطبین (تولید خودکار فایل vCard) -->
+            <div class="action-btn" onclick="saveVCard()">
+                <div class="btn-content">
+                    <div class="icon-box"><i class="fa-solid fa-user-plus"></i></div>
+                    <div class="btn-text">
+                        <span class="btn-title">ذخیره در مخاطبین گوشی</span>
+                        <span class="btn-subtitle" style="direction: rtl;">ذخیره مستقیم شماره</span>
+                    </div>
+                </div>
+                <i class="fa-solid fa-download arrow-icon"></i>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- مودال پاپ‌آپ پیام‌رسان‌ها -->
+    <div class="modal-overlay" id="messengerModal" onclick="closeModalOnOutsideClick(event)">
+        <div class="modal-content">
+            <div class="modal-header">
+                <span class="modal-title">انتخاب پیام‌رسان</span>
+                <button class="modal-close" onclick="closeMessengerModal()"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div class="messengers-grid">
+                
+                <!-- ۱. واتساپ (شماره را بدون + یا صفر اول با کد کشور بگذارید: مثل 989117892966) -->
+                <a href="https://wa.me/989117892966" target="_blank" class="messenger-item">
+                    <div class="messenger-info">
+                        <i class="fa-brands fa-whatsapp" style="color: #25D366; font-size: 1.3rem;"></i>
+                        <span>واتساپ (WhatsApp)</span>
+                    </div>
+                    <i class="fa-solid fa-angle-left arrow-icon"></i>
+                </a>
+
+                <!-- ۲. تلگرام (آیدی تلگرام بدون @) -->
+                <a href="https://t.me/your_telegram" target="_blank" class="messenger-item">
+                    <div class="messenger-info">
+                        <i class="fa-brands fa-telegram" style="color: #229ED9; font-size: 1.3rem;"></i>
+                        <span>تلگرام (Telegram)</span>
+                    </div>
+                    <i class="fa-solid fa-angle-left arrow-icon"></i>
+                </a>
+
+                <!-- ۳. ایتا (آیدی ایتا) -->
+                <a href="https://eitaa.com/your_eitaa" target="_blank" class="messenger-item">
+                    <div class="messenger-info">
+                        <span class="custom-icon" style="font-weight: bold; color: #ff7900;">E</span>
+                        <span>ایتا (Eitaa)</span>
+                    </div>
+                    <i class="fa-solid fa-angle-left arrow-icon"></i>
+                </a>
+
+                <!-- ۴. بله (آیدی بله) -->
+                <a href="https://ble.ir/your_bale" target="_blank" class="messenger-item">
+                    <div class="messenger-info">
+                        <span class="custom-icon" style="font-weight: bold; color: #00a693;">B</span>
+                        <span>بله (Bale)</span>
+                    </div>
+                    <i class="fa-solid fa-angle-left arrow-icon"></i>
+                </a>
+
+                <!-- ۵. روبیکا (آیدی روبیکا) -->
+                <a href="https://rubika.ir/your_rubika" target="_blank" class="messenger-item">
+                    <div class="messenger-info">
+                        <span class="custom-icon" style="font-weight: bold; color: #9c27b0;">R</span>
+                        <span>روبیکا (Rubika)</span>
+                    </div>
+                    <i class="fa-solid fa-angle-left arrow-icon"></i>
+                </a>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- اسکریپت باز/بسته کردن مودال و دانلود مخاطب -->
+    <script>
+        // توابع کنترل پاپ‌آپ
+        function openMessengerModal() {
+            document.getElementById('messengerModal').classList.add('active');
+        }
+
+        function closeMessengerModal() {
+            document.getElementById('messengerModal').classList.remove('active');
+        }
+
+        function closeModalOnOutsideClick(e) {
+            if (e.target.id === 'messengerModal') {
+                closeMessengerModal();
+            }
+        }
+
+        // تولید و ذخیره مستقیم فایل مخاطب در گوشی
+        function saveVCard() {
+            /* اطلاعات تماس را در اینجا تنظیم کنید */
+            const contact = {
+                firstName: "Mohammad",
+                lastName: "Ramezani",
+                phone: "+989117892966", // شماره موبایل
+                title: "محمد رمضانی",
+            };
+
+            const vcardContent = 
+`BEGIN:VCARD
+VERSION:3.0
+N:${contact.lastName};${contact.firstName};;;
+FN:${contact.firstName} ${contact.lastName}
+TITLE:${contact.title}
+TEL;TYPE=CELL:${contact.phone}
+END:VCARD`;
+
+            const blob = new Blob([vcardContent], { type: "text/vcard;charset=utf-8" });
+            const url = URL.createObjectURL(blob);
+            const newLink = document.createElement('a');
+            newLink.download = `${contact.firstName}_${contact.lastName}.vcf`;
+            newLink.textContent = contact.firstName;
+            newLink.href = url;
+            newLink.click();
+            URL.revokeObjectURL(url);
+        }
+    </script>
+</body>
+</html>
