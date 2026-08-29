@@ -5,16 +5,16 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mohammad Ramezani | کارت ویزیت دیجیتال</title>
     
-    <!-- فونت وزیرمتن و فونت آیکون FontAwesome -->
+    <!-- فونت‌ها و آیکون‌ها -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Vazirmatn:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Vazirmatn:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
     <style>
         :root {
             --bg-color: #646363;
-            --card-bg: rgba(35, 36, 38, 0.88);
+            --card-bg: rgba(35, 36, 38, 0.94);
             --button-bg: rgba(45, 47, 50, 0.9);
             --button-hover: rgba(65, 68, 73, 1);
             --silver-primary: #e0e0e0;
@@ -22,6 +22,7 @@
             --silver-border: rgba(220, 220, 225, 0.35);
             --text-main: #f5f5f7;
             --text-sub: #a0a3a8;
+            --orange-vibrant: #ff5500;
         }
 
         * {
@@ -49,7 +50,7 @@
             background: var(--card-bg);
             border-radius: 28px;
             position: relative;
-            padding: 36px 22px;
+            padding: 36px 22px 22px 22px;
             box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5), inset 0 0 0 1px rgba(255, 255, 255, 0.1);
             backdrop-filter: blur(16px);
             overflow: hidden;
@@ -184,7 +185,40 @@
             opacity: 0.5;
         }
 
-        /* مودال‌ها */
+        /* فوتر طراح */
+        .designer-footer {
+            margin-top: 20px;
+            text-align: center;
+            position: relative;
+            z-index: 2;
+        }
+
+        .designer-link {
+            display: inline-block;
+            font-size: 0.78rem;
+            color: var(--silver-primary);
+            text-decoration: none;
+            background: rgba(0, 0, 0, 0.25);
+            padding: 6px 14px;
+            border-radius: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .designer-link:hover {
+            border-color: var(--orange-vibrant);
+            transform: translateY(-1px);
+        }
+
+        .designer-highlight {
+            color: #ff5500;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 800;
+            margin-right: 3px;
+        }
+
+        /* استایل کلی مودال‌ها */
         .modal-overlay {
             position: fixed;
             top: 0;
@@ -213,7 +247,7 @@
             border: 1px solid var(--silver-border);
             width: 100%;
             max-width: 380px;
-            border-radius: 20px;
+            border-radius: 22px;
             padding: 22px 20px;
             box-shadow: 0 20px 40px rgba(0,0,0,0.6);
             transform: scale(0.92);
@@ -291,7 +325,7 @@
             font-size: 1.2rem;
         }
 
-        /* استایل اختصاصی باکس آدرس */
+        /* باکس آدرس */
         .address-box {
             background: rgba(255, 255, 255, 0.03);
             border: 1px dashed rgba(255, 255, 255, 0.15);
@@ -309,6 +343,114 @@
             font-size: 0.76rem;
             color: var(--text-sub);
             margin-bottom: 4px;
+        }
+
+        /* مودال اختصاصی طراح (تم نارنجی) */
+        .designer-modal-content {
+            background: linear-gradient(165deg, #252220 0%, #171615 100%);
+            border: 1.5px solid rgba(255, 85, 0, 0.45);
+            box-shadow: 0 20px 50px rgba(255, 85, 0, 0.2);
+            text-align: center;
+        }
+
+        .designer-logo-box {
+            width: 80px;
+            height: 80px;
+            margin: 0 auto 12px;
+            background: rgba(255, 85, 0, 0.08);
+            border: 1px solid rgba(255, 85, 0, 0.25);
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 10px;
+        }
+
+        .designer-logo-box img {
+            max-width: 100%;
+            max-height: 100%;
+            object-fit: contain;
+        }
+
+        .designer-name {
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: #fff;
+            margin: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 10px;
+        }
+
+        .designer-logo-box img {
+            max-width: 100%;
+            max-height: 100%;
+            object-fit: contain;
+        }
+
+        .designer-name {
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: #fff;
+            margin-bottom: 2px;
+        }
+
+        .designer-brand-tag {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 0.85rem;
+            font-weight: 800;
+            color: var(--orange-vibrant);
+            letter-spacing: 1px;
+            margin-bottom: 10px;
+        }
+
+        .designer-bio {
+            font-size: 0.84rem;
+            color: #d1d5db;
+            line-height: 1.65;
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            border-radius: 12px;
+            padding: 12px 14px;
+            margin-bottom: 16px;
+        }
+
+        .designer-actions {
+            display: flex;
+            flex-direction: column;
+            gap: 9px;
+        }
+
+        .designer-btn-call {
+            background: linear-gradient(135deg, #ff6a00 0%, #ff3b00 100%);
+            color: #fff;
+            padding: 11px;
+            border}
+
+        .designer-btn-call:hover {
+            filter: brightness(1.1);
+            transform: translateY(-2px);
+        }
+
+        .designer-btn-secondary {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            color: #f1f5f9;
+            padding: 10px;
+            border-radius: 12px;
+            text-decoration: none;
+            font-size: 0.88rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            transition: 0.2s ease;
+        }
+
+        .designer-btn-secondary:hover {
+            background: rgba(255, 255, 255, 0.1);
+            border-color: rgba(255, 85, 0, 0.5);
         }
     </style>
 </head>
@@ -381,6 +523,55 @@
             </div>
 
         </div>
+
+        <!-- فوتر طراح -->
+        <div class="designer-footer">
+            <div class="designer-link" onclick="openDesignerModal()">
+                طراحی و تولید توسط <span class="designer-highlight">Ehsandesigns</span>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- مودال اختصاصی طراح (احسان نباتی / Ehsandesigns) -->
+    <div class="modal-overlay" id="designerModal" onclick="closeDesignerOnOutsideClick(event)">
+        <div class="modal-content designer-modal-content">
+            <div class="modal-header" style="border-bottom: 1px solid rgba(255, 85, 0, 0.2);">
+                <span class="modal-title" style="color: var(--orange-vibrant);"><i class="fa-solid fa-paint-brush"></i> استودیو طراحی</span>
+                <button class="modal-close" onclick="closeDesignerModal()"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            
+            <div class="designer-logo-box">
+                <img src="Logo-02.png" alt="Ehsandesigns Logo" onerror="this.src='https://via.placeholder.com/80x80/2a2a2a/ff5500?text=LOGO'">
+            </div>
+            
+            <h3 class="designer-name">احسان نباتی</h3>
+            <div class="designer-brand-tag">EHSANDESIGNS</div>
+
+            <p class="designer-bio">
+                طراحی تخصصی هویت بصری، لوگو، کارت ویزیت هوشمند، بسته‌بندی، بنر و تمامی خدمات گرافیک و چاپ.
+            </p>
+
+            <div class="designer-actions">
+                <!-- تماس مستقیم -->
+                <a href="tel:+989300613390" class="designer-btn-call">
+                    <i class="fa-solid fa-phone"></i>
+                    <span>تماس و سفارش (۰۹۳۰۰۶۱۳۳۹۰)</span>
+                </a>
+
+                <!-- پیام واتساپ -->
+                <a href="https://wa.me/989300613390" target="_blank" class="designer-btn-secondary">
+                    <i class="fa-brands fa-whatsapp" style="color: #25D366;"></i>
+                    <span>ارسال پیام در واتساپ</span>
+                </a>
+
+                <!-- اینستاگرام -->
+                <a href="https://instagram.com/Ehsandesignsir" target="_blank" class="designer-btn-secondary">
+                    <i class="fa-brands fa-instagram" style="color: #ff5500;"></i>
+                    <span>مشاهده نمونه‌کارها در اینستاگرام</span>
+                </a>
+            </div>
+        </div>
     </div>
 
     <!-- مودال مسیریابی (بلد و نشان) -->
@@ -391,16 +582,12 @@
                 <button class="modal-close" onclick="closeMapModal()"><i class="fa-solid fa-xmark"></i></button>
             </div>
             
-            <!-- نمایش آدرس متنی -->
             <div class="address-box">
                 <span>آدرس فروشگاه:</span>
                 بابل، خیابان شهید صالحی، پاساژ لاله، فروشگاه موبایل محمد رمضانی
             </div>
 
-            <!-- گزینه‌های مسیریابی -->
             <div class="modal-list">
-                
-                <!-- مسیر یابی با بلد -->
                 <a href="https://balad.ir/p/4FZMmFpAA0ClWj" target="_blank" class="modal-item">
                     <div class="item-info">
                         <i class="fa-solid fa-map-location-dot" style="color: #00c37b; font-size: 1.25rem;"></i>
@@ -409,7 +596,6 @@
                     <i class="fa-solid fa-angle-left arrow-icon"></i>
                 </a>
 
-                <!-- مسیر یابی با نشان -->
                 <a href="https://nshn.ir/_bfhhhWFL7nr" target="_blank" class="modal-item">
                     <div class="item-info">
                         <i class="fa-solid fa-diamond-turn-right" style="color: #2b7fff; font-size: 1.25rem;"></i>
@@ -417,7 +603,6 @@
                     </div>
                     <i class="fa-solid fa-angle-left arrow-icon"></i>
                 </a>
-
             </div>
         </div>
     </div>
@@ -431,7 +616,6 @@
             </div>
             <div class="modal-list">
                 
-                <!-- ۱. واتساپ -->
                 <a href="https://wa.me/989117892966" target="_blank" class="modal-item">
                     <div class="item-info">
                         <i class="fa-brands fa-whatsapp" style="color: #25D366; font-size: 1.25rem;"></i>
@@ -440,7 +624,6 @@
                     <i class="fa-solid fa-angle-left arrow-icon"></i>
                 </a>
 
-                <!-- ۲. تلگرام -->
                 <a href="https://t.me/+989117892966" target="_blank" class="modal-item">
                     <div class="item-info">
                         <i class="fa-brands fa-telegram" style="color: #229ED9; font-size: 1.25rem;"></i>
@@ -449,7 +632,6 @@
                     <i class="fa-solid fa-angle-left arrow-icon"></i>
                 </a>
 
-                <!-- ۳. ایتا -->
                 <a href="https://eitaa.com/+989117892966" target="_blank" class="modal-item">
                     <div class="item-info">
                         <span class="custom-icon" style="font-weight: bold; color: #ff7900;">E</span>
@@ -458,7 +640,6 @@
                     <i class="fa-solid fa-angle-left arrow-icon"></i>
                 </a>
 
-                <!-- ۴. بله -->
                 <a href="https://ble.ir/your_bale" target="_blank" class="modal-item">
                     <div class="item-info">
                         <span class="custom-icon" style="font-weight: bold; color: #00a693;">B</span>
@@ -467,7 +648,6 @@
                     <i class="fa-solid fa-angle-left arrow-icon"></i>
                 </a>
 
-                <!-- ۵. روبیکا -->
                 <a href="https://rubika.ir/+989117892966" target="_blank" class="modal-item">
                     <div class="item-info">
                         <span class="custom-icon" style="font-weight: bold; color: #9c27b0;">R</span>
@@ -488,6 +668,7 @@
         function closeMessengerModal() {
             document.getElementById('messengerModal').classList.remove('active');
         }
+
         function openMapModal() {
             document.getElementById('mapModal').classList.add('active');
         }
@@ -495,11 +676,21 @@
             document.getElementById('mapModal').classList.remove('active');
         }
 
+        function openDesignerModal() {
+            document.getElementById('designerModal').classList.add('active');
+        }
+        function closeDesignerModal() {
+            document.getElementById('designerModal').classList.remove('active');
+        }
+
         function closeModalOnOutsideClick(e) {
             if (e.target.id === 'messengerModal') closeMessengerModal();
         }
         function closeMapOnOutsideClick(e) {
             if (e.target.id === 'mapModal') closeMapModal();
+        }
+        function closeDesignerOnOutsideClick(e) {
+            if (e.target.id === 'designerModal') closeDesignerModal();
         }
 
         function saveVCard() {
