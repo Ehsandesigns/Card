@@ -8,20 +8,20 @@
     <!-- فونت وزیرمتن و فونت آیکون FontAwesome -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Vazirmatn:wght@400;500;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Vazirmatn:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
     <style>
         :root {
             --bg-color: #646363;
-            --card-bg: rgba(35, 36, 38, 0.85);
+            --card-bg: rgba(35, 36, 38, 0.88);
             --button-bg: rgba(45, 47, 50, 0.9);
-            --button-hover: rgba(60, 63, 68, 1);
+            --button-hover: rgba(65, 68, 73, 1);
             --silver-primary: #e0e0e0;
             --silver-gradient: linear-gradient(135deg, #ffffff 0%, #c0c0c0 50%, #8a8d91 100%);
-            --silver-border: rgba(220, 220, 225, 0.4);
+            --silver-border: rgba(220, 220, 225, 0.35);
             --text-main: #f5f5f7;
-            --text-sub: #b0b3b8;
+            --text-sub: #a0a3a8;
         }
 
         * {
@@ -45,17 +45,17 @@
         /* کارت اصلی */
         .business-card {
             width: 100%;
-            max-width: 420px;
+            max-width: 400px;
             background: var(--card-bg);
             border-radius: 28px;
             position: relative;
-            padding: 40px 24px;
+            padding: 36px 22px;
             box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5), inset 0 0 0 1px rgba(255, 255, 255, 0.1);
             backdrop-filter: blur(16px);
             overflow: hidden;
         }
 
-        /* حاشیه و گوشه‌های نقره‌ای کلاسیک لوکس */
+        /* حاشیه و گوشه‌های نقره‌ای */
         .silver-frame {
             position: absolute;
             top: 12px;
@@ -69,8 +69,8 @@
 
         .corner-ornament {
             position: absolute;
-            width: 32px;
-            height: 32px;
+            width: 28px;
+            height: 28px;
             stroke: #d1d5db;
             fill: none;
             stroke-width: 1.5;
@@ -85,13 +85,13 @@
             text-align: center;
             position: relative;
             z-index: 2;
-            margin-bottom: 28px;
+            margin-bottom: 24px;
         }
 
         .logo-container {
-            width: 95px;
-            height: 95px;
-            margin: 0 auto 16px;
+            width: 90px;
+            height: 90px;
+            margin: 0 auto 14px;
             display: flex;
             align-items: center;
             justify-content: center;
@@ -106,18 +106,18 @@
 
         .name-title {
             font-family: 'Montserrat', sans-serif;
-            font-size: 1.6rem;
+            font-size: 1.5rem;
             font-weight: 700;
             letter-spacing: 0.5px;
             background: var(--silver-gradient);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
-            margin-bottom: 6px;
+            margin-bottom: 4px;
             direction: ltr;
         }
 
         .subtitle {
-            font-size: 0.9rem;
+            font-size: 0.88rem;
             color: var(--text-sub);
             font-weight: 400;
         }
@@ -126,7 +126,7 @@
         .links-list {
             display: flex;
             flex-direction: column;
-            gap: 13px;
+            gap: 11px;
             position: relative;
             z-index: 2;
         }
@@ -136,12 +136,12 @@
             align-items: center;
             justify-content: space-between;
             background: var(--button-bg);
-            border: 1px solid rgba(255, 255, 255, 0.08);
-            padding: 13px 18px;
-            border-radius: 16px;
+            border: 1px solid rgba(255, 255, 255, 0.07);
+            padding: 12px 16px;
+            border-radius: 14px;
             text-decoration: none;
             color: var(--text-main);
-            transition: all 0.25s ease;
+            transition: all 0.2s ease;
             cursor: pointer;
             width: 100%;
         }
@@ -150,54 +150,41 @@
             background: var(--button-hover);
             border-color: rgba(220, 220, 225, 0.4);
             transform: translateY(-2px);
-            box-shadow: 0 6px 15px rgba(0,0,0,0.25);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.25);
         }
 
         .btn-content {
             display: flex;
             align-items: center;
-            gap: 14px;
+            gap: 12px;
         }
 
         .icon-box {
-            width: 40px;
-            height: 40px;
+            width: 38px;
+            height: 38px;
             background: rgba(255, 255, 255, 0.05);
             border: 1px solid var(--silver-border);
             border-radius: 10px;
             display: flex;
             align-items: center;
             justify-content: center;
-            font-size: 1.15rem;
+            font-size: 1.1rem;
             color: #f1f5f9;
         }
 
-        .btn-text {
-            text-align: right;
-        }
-
         .btn-title {
-            font-size: 0.95rem;
-            font-weight: 700;
-            display: block;
-        }
-
-        .btn-subtitle {
-            font-size: 0.78rem;
-            color: var(--text-sub);
-            direction: ltr;
-            text-align: right;
-            display: block;
-            margin-top: 1px;
+            font-size: 0.92rem;
+            font-weight: 600;
+            color: var(--text-main);
         }
 
         .arrow-icon {
             color: var(--silver-primary);
-            font-size: 0.85rem;
-            opacity: 0.6;
+            font-size: 0.8rem;
+            opacity: 0.5;
         }
 
-        /* استایل اختصاصی مودال پاپ‌آپ پیام‌رسان‌ها */
+        /* مودال‌ها */
         .modal-overlay {
             position: fixed;
             top: 0;
@@ -225,11 +212,11 @@
             background: #25272a;
             border: 1px solid var(--silver-border);
             width: 100%;
-            max-width: 360px;
-            border-radius: 22px;
-            padding: 24px;
+            max-width: 380px;
+            border-radius: 20px;
+            padding: 22px 20px;
             box-shadow: 0 20px 40px rgba(0,0,0,0.6);
-            transform: scale(0.9);
+            transform: scale(0.92);
             transition: transform 0.3s ease;
         }
 
@@ -241,32 +228,36 @@
             display: flex;
             justify-content: space-between;
             align-items: center;
-            margin-bottom: 20px;
+            margin-bottom: 14px;
             border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-            padding-bottom: 12px;
+            padding-bottom: 10px;
         }
 
         .modal-title {
-            font-size: 1.05rem;
-            font-weight: 700;
+            font-size: 1rem;
+            font-weight: 600;
             color: #fff;
+            display: flex;
+            align-items: center;
+            gap: 8px;
         }
 
         .modal-close {
             background: none;
             border: none;
             color: var(--text-sub);
-            font-size: 1.2rem;
+            font-size: 1.25rem;
             cursor: pointer;
+            line-height: 1;
         }
 
-        .messengers-grid {
+        .modal-list {
             display: flex;
             flex-direction: column;
             gap: 10px;
         }
 
-        .messenger-item {
+        .modal-item {
             display: flex;
             align-items: center;
             justify-content: space-between;
@@ -276,37 +267,57 @@
             border: 1px solid rgba(255, 255, 255, 0.06);
             text-decoration: none;
             color: #fff;
+            font-size: 0.92rem;
             transition: 0.2s ease;
         }
 
-        .messenger-item:hover {
+        .modal-item:hover {
             background: rgba(255, 255, 255, 0.1);
             border-color: var(--silver-primary);
         }
 
-        .messenger-info {
+        .item-info {
             display: flex;
             align-items: center;
             gap: 12px;
-            font-size: 0.95rem;
         }
 
         .custom-icon {
-            width: 22px;
-            height: 22px;
+            width: 24px;
+            height: 24px;
             display: flex;
             align-items: center;
             justify-content: center;
+            font-size: 1.2rem;
+        }
+
+        /* استایل اختصاصی باکس آدرس */
+        .address-box {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px dashed rgba(255, 255, 255, 0.15);
+            border-radius: 12px;
+            padding: 12px;
+            margin-bottom: 16px;
+            line-height: 1.6;
+            color: #e2e8f0;
+            font-size: 0.88rem;
+            text-align: right;
+        }
+        
+        .address-box span {
+            display: block;
+            font-size: 0.76rem;
+            color: var(--text-sub);
+            margin-bottom: 4px;
         }
     </style>
 </head>
 <body>
 
     <div class="business-card">
-        <!-- حاشیه و نگاره‌های متالیک نقره‌ای -->
+        <!-- حاشیه و نگاره‌های نقره‌ای -->
         <div class="silver-frame"></div>
         
-        <!-- گوشه‌های تزئینی SVG -->
         <svg class="corner-ornament corner-tr" viewBox="0 0 36 36"><path d="M2,2 L26,2 C30,2 34,6 34,10 L34,34 M8,8 L26,8 M8,8 L8,26"/></svg>
         <svg class="corner-ornament corner-tl" viewBox="0 0 36 36"><path d="M2,2 L26,2 C30,2 34,6 34,10 L34,34 M8,8 L26,8 M8,8 L8,26"/></svg>
         <svg class="corner-ornament corner-br" viewBox="0 0 36 36"><path d="M2,2 L26,2 C30,2 34,6 34,10 L34,34 M8,8 L26,8 M8,8 L8,26"/></svg>
@@ -315,65 +326,56 @@
         <!-- بخش بالای کارت: لوگو و نام -->
         <div class="header">
             <div class="logo-container">
-                <!-- آدرس تصویر لوگوی PNG شفاف خود را اینجا بگذارید -->
-                <img src="logo.png" alt="Logo" onerror="this.src='https://via.placeholder.com/100x100/3a3a3a/ffffff?text=LOGO'">
+                <img src="logo-01.png" alt="Logo" onerror="this.src='https://via.placeholder.com/90x90/3a3a3a/ffffff?text=LOGO'">
             </div>
             <h1 class="name-title">Mohammad Ramezani</h1>
-            <!-- عنوان شغلی یا توضیحات کوتاه اختیاری -->
             <p class="subtitle">محمد رمضانی</p>
         </div>
 
-        <!-- دکمه‌های عملکرد اصلی -->
+        <!-- لیست دکمه‌های مینیمال -->
         <div class="links-list">
 
-            <!-- ۱. تماس مستقیم تلفنی -->
-            <!-- در قسمت href شماره خود را با کد کشور وارد کنید: مثلاً tel:+989117892966 -->
+            <!-- ۱. تماس -->
             <a href="tel:+989117892966" class="action-btn">
                 <div class="btn-content">
                     <div class="icon-box"><i class="fa-solid fa-phone"></i></div>
-                    <div class="btn-text">
-                        <span class="btn-title">تماس مستقیم</span>
-                        <!-- شماره قابل نمایش -->
-                        <span class="btn-subtitle">+989117892966</span>
-                    </div>
+                    <span class="btn-title">تماس تلفنی</span>
                 </div>
                 <i class="fa-solid fa-arrow-left arrow-icon"></i>
             </a>
 
-            <!-- ۲. ارسال پیام سریع (باز کردن مودال پیام‌رسان‌ها) -->
+            <!-- ۲. ارسال پیام -->
             <div class="action-btn" onclick="openMessengerModal()">
                 <div class="btn-content">
                     <div class="icon-box"><i class="fa-solid fa-comments"></i></div>
-                    <div class="btn-text">
-                        <span class="btn-title">ارسال پیام سریع</span>
-                        <span class="btn-subtitle" style="direction: rtl;">واتساپ، تلگرام، ایتا، بله، روبیکا</span>
-                    </div>
+                    <span class="btn-title">ارسال پیام</span>
                 </div>
                 <i class="fa-solid fa-chevron-left arrow-icon"></i>
             </div>
 
-            <!-- ۳. اینستاگرام -->
-            <!-- در قسمت href آدرس پیج خود را قرار دهید -->
-            <a href="https://instagram.com/your_username" target="_blank" class="action-btn">
+            <!-- ۳. مسیریابی و آدرس -->
+            <div class="action-btn" onclick="openMapModal()">
+                <div class="btn-content">
+                    <div class="icon-box"><i class="fa-solid fa-location-dot"></i></div>
+                    <span class="btn-title">مسیریابی و آدرس</span>
+                </div>
+                <i class="fa-solid fa-chevron-left arrow-icon"></i>
+            </div>
+
+            <!-- ۴. اینستاگرام -->
+            <a href="https://instagram.com/mohammadramzani011" target="_blank" class="action-btn">
                 <div class="btn-content">
                     <div class="icon-box"><i class="fa-brands fa-instagram"></i></div>
-                    <div class="btn-text">
-                        <span class="btn-title">صفحه اینستاگرام</span>
-                        <!-- آیدی اینستاگرام -->
-                        <span class="btn-subtitle">@mohammadramzani011</span>
-                    </div>
+                    <span class="btn-title">اینستاگرام</span>
                 </div>
                 <i class="fa-solid fa-arrow-left arrow-icon"></i>
             </a>
 
-            <!-- ۴. ذخیره در مخاطبین (تولید خودکار فایل vCard) -->
+            <!-- ۵. ذخیره مخاطب -->
             <div class="action-btn" onclick="saveVCard()">
                 <div class="btn-content">
                     <div class="icon-box"><i class="fa-solid fa-user-plus"></i></div>
-                    <div class="btn-text">
-                        <span class="btn-title">ذخیره در مخاطبین گوشی</span>
-                        <span class="btn-subtitle" style="direction: rtl;">ذخیره مستقیم شماره</span>
-                    </div>
+                    <span class="btn-title">ذخیره در مخاطبین</span>
                 </div>
                 <i class="fa-solid fa-download arrow-icon"></i>
             </div>
@@ -381,54 +383,93 @@
         </div>
     </div>
 
-    <!-- مودال پاپ‌آپ پیام‌رسان‌ها -->
+    <!-- مودال مسیریابی (بلد و نشان) -->
+    <div class="modal-overlay" id="mapModal" onclick="closeMapOnOutsideClick(event)">
+        <div class="modal-content">
+            <div class="modal-header">
+                <span class="modal-title"><i class="fa-solid fa-location-dot" style="color: #ff5252;"></i> نشانی و مسیریابی</span>
+                <button class="modal-close" onclick="closeMapModal()"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            
+            <!-- نمایش آدرس متنی -->
+            <div class="address-box">
+                <span>آدرس فروشگاه:</span>
+                بابل، خیابان شهید صالحی، پاساژ لاله، فروشگاه موبایل محمد رمضانی
+            </div>
+
+            <!-- گزینه‌های مسیریابی -->
+            <div class="modal-list">
+                
+                <!-- مسیر یابی با بلد -->
+                <a href="https://balad.ir/p/4FZMmFpAA0ClWj" target="_blank" class="modal-item">
+                    <div class="item-info">
+                        <i class="fa-solid fa-map-location-dot" style="color: #00c37b; font-size: 1.25rem;"></i>
+                        <span>مسیریابی با بلد</span>
+                    </div>
+                    <i class="fa-solid fa-angle-left arrow-icon"></i>
+                </a>
+
+                <!-- مسیر یابی با نشان -->
+                <a href="https://nshn.ir/_bfhhhWFL7nr" target="_blank" class="modal-item">
+                    <div class="item-info">
+                        <i class="fa-solid fa-diamond-turn-right" style="color: #2b7fff; font-size: 1.25rem;"></i>
+                        <span>مسیریابی با نشان</span>
+                    </div>
+                    <i class="fa-solid fa-angle-left arrow-icon"></i>
+                </a>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- مودال پیام‌رسان‌ها -->
     <div class="modal-overlay" id="messengerModal" onclick="closeModalOnOutsideClick(event)">
         <div class="modal-content">
             <div class="modal-header">
                 <span class="modal-title">انتخاب پیام‌رسان</span>
                 <button class="modal-close" onclick="closeMessengerModal()"><i class="fa-solid fa-xmark"></i></button>
             </div>
-            <div class="messengers-grid">
+            <div class="modal-list">
                 
-                <!-- ۱. واتساپ (شماره را بدون + یا صفر اول با کد کشور بگذارید: مثل 989117892966) -->
-                <a href="https://wa.me/989117892966" target="_blank" class="messenger-item">
-                    <div class="messenger-info">
-                        <i class="fa-brands fa-whatsapp" style="color: #25D366; font-size: 1.3rem;"></i>
+                <!-- ۱. واتساپ -->
+                <a href="https://wa.me/989117892966" target="_blank" class="modal-item">
+                    <div class="item-info">
+                        <i class="fa-brands fa-whatsapp" style="color: #25D366; font-size: 1.25rem;"></i>
                         <span>واتساپ (WhatsApp)</span>
                     </div>
                     <i class="fa-solid fa-angle-left arrow-icon"></i>
                 </a>
 
-                <!-- ۲. تلگرام (آیدی تلگرام بدون @) -->
-                <a href="https://t.me/+989117892966" target="_blank" class="messenger-item">
-                    <div class="messenger-info">
-                        <i class="fa-brands fa-telegram" style="color: #229ED9; font-size: 1.3rem;"></i>
+                <!-- ۲. تلگرام -->
+                <a href="https://t.me/+989117892966" target="_blank" class="modal-item">
+                    <div class="item-info">
+                        <i class="fa-brands fa-telegram" style="color: #229ED9; font-size: 1.25rem;"></i>
                         <span>تلگرام (Telegram)</span>
                     </div>
                     <i class="fa-solid fa-angle-left arrow-icon"></i>
                 </a>
 
-                <!-- ۳. ایتا (آیدی ایتا) -->
-                <a href="https://eitaa.com/+989117892966" target="_blank" class="messenger-item">
-                    <div class="messenger-info">
+                <!-- ۳. ایتا -->
+                <a href="https://eitaa.com/+989117892966" target="_blank" class="modal-item">
+                    <div class="item-info">
                         <span class="custom-icon" style="font-weight: bold; color: #ff7900;">E</span>
                         <span>ایتا (Eitaa)</span>
                     </div>
                     <i class="fa-solid fa-angle-left arrow-icon"></i>
                 </a>
 
-                <!-- ۴. بله (آیدی بله) -->
-                <a href="https://ble.ir/your_bale" target="_blank" class="messenger-item">
-                    <div class="messenger-info">
+                <!-- ۴. بله -->
+                <a href="https://ble.ir/your_bale" target="_blank" class="modal-item">
+                    <div class="item-info">
                         <span class="custom-icon" style="font-weight: bold; color: #00a693;">B</span>
                         <span>بله (Bale)</span>
                     </div>
                     <i class="fa-solid fa-angle-left arrow-icon"></i>
                 </a>
 
-                <!-- ۵. روبیکا (آیدی روبیکا) -->
-                <a href="https://rubika.ir/+989117892966" target="_blank" class="messenger-item">
-                    <div class="messenger-info">
+                <!-- ۵. روبیکا -->
+                <a href="https://rubika.ir/+989117892966" target="_blank" class="modal-item">
+                    <div class="item-info">
                         <span class="custom-icon" style="font-weight: bold; color: #9c27b0;">R</span>
                         <span>روبیکا (Rubika)</span>
                     </div>
@@ -439,31 +480,35 @@
         </div>
     </div>
 
-    <!-- اسکریپت باز/بسته کردن مودال و دانلود مخاطب -->
+    <!-- جاوااسکریپت -->
     <script>
-        // توابع کنترل پاپ‌آپ
         function openMessengerModal() {
             document.getElementById('messengerModal').classList.add('active');
         }
-
         function closeMessengerModal() {
             document.getElementById('messengerModal').classList.remove('active');
         }
-
-        function closeModalOnOutsideClick(e) {
-            if (e.target.id === 'messengerModal') {
-                closeMessengerModal();
-            }
+        function openMapModal() {
+            document.getElementById('mapModal').classList.add('active');
+        }
+        function closeMapModal() {
+            document.getElementById('mapModal').classList.remove('active');
         }
 
-        // تولید و ذخیره مستقیم فایل مخاطب در گوشی
+        function closeModalOnOutsideClick(e) {
+            if (e.target.id === 'messengerModal') closeMessengerModal();
+        }
+        function closeMapOnOutsideClick(e) {
+            if (e.target.id === 'mapModal') closeMapModal();
+        }
+
         function saveVCard() {
-            /* اطلاعات تماس را در اینجا تنظیم کنید */
             const contact = {
                 firstName: "Mohammad",
                 lastName: "Ramezani",
-                phone: "+989117892966", // شماره موبایل
-                title: "محمد رمضانی",
+                phone: "+989117892966",
+                title: "فروشگاه موبایل محمد رمضانی",
+                address: "بابل، خیابان شهید صالحی، پاساژ لاله"
             };
 
             const vcardContent = 
@@ -471,7 +516,8 @@
 VERSION:3.0
 N:${contact.lastName};${contact.firstName};;;
 FN:${contact.firstName} ${contact.lastName}
-TITLE:${contact.title}
+ORG:${contact.title}
+ADR;TYPE=WORK:;;${contact.address};;;;
 TEL;TYPE=CELL:${contact.phone}
 END:VCARD`;
 
